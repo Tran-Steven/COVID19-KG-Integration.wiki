@@ -63,10 +63,7 @@ https://steven-tran.notion.site/Enhancing-COVID-19-Information-Verification-in-L
 ## Authors
 
 Steven Tran  
-Khoa Le  
-Tushar Mishra  
-Owen Na  
-I. Budak Arpinar
+
 
 **Neuro-Symbolic Computing Research Lab**  
 School of Computing  
